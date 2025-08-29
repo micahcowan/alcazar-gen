@@ -1,7 +1,7 @@
 project(alcazar-gen)
 cmake_minimum_required(VERSION 2.8)
 
-find_package(Boost 1.36.0 COMPONENTS program_options)
+find_package(Boost 1.36.0 REQUIRED COMPONENTS program_options)
 set(CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR}/cmake)
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${PROJECT_SOURCE_DIR}/bin)
 set(CMAKE_CXX_FLAGS "-Wall -Wextra -std=c++11 -O2")
