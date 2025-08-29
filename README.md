@@ -2,7 +2,7 @@
 A SAT-based generator for [Alcazar](http://www.theincrediblecompany.com/alcazar-1/) puzzles.
 
 ## Building
-1. Install `cmake` and `boost`.
+1. Install `cmake`, `zlib`, and `boost`. You must also include Boost's `program_options` library.
 2. Run `make` to compile alcazar-gen
 3. done
 
